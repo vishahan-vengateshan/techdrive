@@ -533,5 +533,185 @@ window.ETD_CATALOG = [
       }
     ],
     "blurb": "Right-angle and parallel gear units for high-power drives, up to 6,000 kW and 282,000 Nm."
+  },
+  {
+    "key": "Drive Electronics",
+    "title": "Drive Electronics",
+    "subcategories": [
+      {
+        "key": "Control Cabinet Inverters",
+        "title": "Control Cabinet Inverters",
+        "products": [
+          {
+            "slug": "NORDAC PRO - SK 500P - Frequency Inverter",
+            "name": "NORDAC PRO - SK 500P - Frequency Inverter",
+            "img": "images/products/NORDAC PRO  SK 500P.webp",
+            "specs": [
+              [
+                "Power range",
+                "0.25 kW – 160 kW"
+              ],
+              [
+                "Protection class",
+                "IP20"
+              ]
+            ],
+            "features": [
+              "Simple system integration via multi-protocol Ethernet interface",
+              "Fast commissioning due to voltage-free parameterisation via USB port",
+              "Multiple axis operation controllable via multi-encoder interface"
+            ]
+          },
+          {
+            "slug": "NORDAC PRO SK 500E",
+            "name": "NORDAC PRO SK 500E",
+            "img": "images/products/NORDAC PRO SK 500E.webp",
+            "specs": [
+              [
+                "Power range:",
+                "0.25 - 160 kW"
+              ],
+              [
+                "Protection class",
+                "IP20"
+              ],
+
+            ],
+            "features": [
+              "Flexibly adjustable thanks to scalable Ethernet interfaces",
+              "Scalable range of functions with plug-in optional modules",
+              "Multiple axis operation controllable via multi-encoder interface"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "Decentralised Drive Technology",
+        "title": "Decentralised Drive Technology",
+        "products": [
+          {
+            "slug": "NORDAC ON / ON+ SK 300P",
+            "name": "NORDAC ON / ON+ SK 300P",
+            "img": "images/products/SK 300P.webp",
+            "specs": [
+              [
+                "Power range",
+                "0.37 - 3.7 kW"
+              ],
+              [
+                "Protection class",
+                "IP55, IP66"
+              ]
+            ],
+            "features": [
+              "Versatile use with wall or motor mounting",
+              "Simple integration via multi-protocol Ethernet interface",
+              "Fast plug-and-play commissioning"
+            ]
+          },
+          {
+            "slug": "NORDAC LINK SK 250E-FDS and SK 380P-FDS ",
+            "name": "NORDAC LINK SK 250E-FDS and SK 380P-FDS ",
+            "img": "images/products/SK 380P FDS .webp",
+            "specs": [
+              [
+                "Power range",
+                "0.37 - 7.5 kW"
+              ],
+              [
+                "Protection class",
+                "IP55, IP65"
+              ]
+            ],
+            "features": [
+              "Wall‑mounted installation close to the drive",
+              "Simple installation and maintenance due to full plug-in capability",
+              "Free configuration for your application"
+            ]
+          },
+          {
+            "slug": "NORDAC FLEX - SK 200E",
+            "name": "NORDAC FLEX - SK 200E",
+            "img": "images/products/SK 200E.webp",
+            "specs": [
+              [
+                "Power range",
+                "0.25 - 22 kW"
+              ],
+              [
+                "Protection class",
+                "IP55, IP66"
+              ]
+            ],
+            "features": [
+              "Versatile use with wall or motor mounting",
+              "Flexibly adjustable thanks to the modular design",
+              "High functionality for a wide range of applications"
+            ]
+          },
+          {
+            "slug": "NORDAC BASE - SK 180E - Frequency Inverter",
+            "name": "NORDAC BASE - SK 180E - Frequency Inverter",
+            "img": "images/products/SK 180E.webp",
+            "specs": [
+              [
+                "Power range",
+                "0.25 – 2.2 kW"
+              ],
+              [
+                "Protection class",
+                "IP55, IP66"
+              ]
+            ],
+            "features": [
+              "Versatile use with wall or motor mounting",
+              "Economic dimensioning with functional basic equipment",
+              "Low space requirements thanks to compact size"
+            ]
+          },
+          {
+            "slug": "NORDAC LINK - SK 155E - Motor Starter",
+            "name": "NORDAC LINK - SK 155E - Motor Starter",
+            "img": "images/products/SK 155E.webp",
+            "specs": [
+              [
+                "Power range",
+                "0.06 - 3.0 kW"
+              ],
+              [
+                "Protection class",
+                "IP65"
+              ]
+            ],
+            "features": [
+              "Wall‑mounted installation close to the drive",
+              "Simple installation and maintenance due to full plug-in capability",
+              "Free configuration for your application"
+            ]
+          },
+          {
+            "slug": "NORDAC START SK 135E",
+            "name": "NORDAC START SK 135E",
+            "img": "images/products/SK 135E.webp",
+            "specs": [
+              [
+                "Power range",
+                "0.25 – 7.5 kW"
+              ],
+              [
+                "Protection class",
+                "IP55, IP66"
+              ]
+            ],
+            "features": [
+              "Versatile use with wall or motor mounting",
+              "Flexible use via switching mode and soft start",
+              "Easy to integrate into any system thanks to motor protection and reversing function"
+            ]
+          }
+        ]
+      }
+    ],
+    "blurb": "Frequency Inverters and Motor Starters."
   }
 ];
